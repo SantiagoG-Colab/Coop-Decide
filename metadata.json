@@ -1,0 +1,5 @@
+{
+  "name": "Coop-Decide: Paprika Ranking",
+  "description": "An application to help worker cooperatives make complex decisions collaboratively using the PAPRIKA pairwise ranking framework, powered by the Gemini API to generate evaluation criteria.",
+  "requestFramePermissions": []
+}
